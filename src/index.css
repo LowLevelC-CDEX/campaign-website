@@ -1,0 +1,18 @@
+/* Global defaults — campaign colors live in App.css for one place to edit */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
